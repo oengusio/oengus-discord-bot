@@ -7,6 +7,7 @@ import (
 	"github.com/bwmarrin/discordgo"
 )
 
+// select count(id), date_part('year', start_date) as year from marathon group by year order by year;
 func OengusStats(s *discordgo.Session, i *discordgo.InteractionCreate) {
 	s.InteractionRespond(i.Interaction, &discordgo.InteractionResponse{
 		Type: discordgo.InteractionResponseChannelMessageWithSource,
@@ -31,7 +32,10 @@ func OengusStats(s *discordgo.Session, i *discordgo.InteractionCreate) {
 								"**Marathons in 2021**: 247\n" +
 								"**Marathons in 2022**: 260\n" +
 								"**Marathons in 2023**: 274\n" +
-								"**Marathons in 2024**: 241",
+								"**Marathons in 2024**: 241\n" +
+								"**Marathons in 2025**: 220\n" +
+								"**Marathons in 2026**: 211\n" +
+								"**Marathons in 2030**: 1 (who are you?)",
 						},
 					},
 				},
